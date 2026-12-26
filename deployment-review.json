@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-26T04:21:43.560Z",
+  "repositoryProposed": "bishouyi254-source/hlxx-offline-test",
+  "pageBytes": 60132781,
+  "catalogEntries": 41753,
+  "embeddedEntries": 13516,
+  "embeddedRawBytes": 177051091,
+  "remoteEntries": 28237,
+  "remoteListedBytes": 1475828902,
+  "remoteHost": "https://client.huanlingxiuxian.com",
+  "defaultProfile": "full",
+  "externalAudioIncluded": false,
+  "requiresNodeOnHost": false,
+  "published": false,
+  "knownLimitations": [
+    "尚未实现所有原版系统的离线操作",
+    "满级测试档不代表所有独立系统均已满培养",
+    "原客户端仍报告缺失资源",
+    "联网加载的美术资源依赖原资源站持续可用",
+    "浏览器与localhost的存档分开"
+  ],
+  "browserValidation": {
+    "status": "incomplete",
+    "reason": "浏览器检查工具连续超时；静态候选页曾完成原引擎加载，但修正图片加载限制后的完整进图验证未完成。",
+    "syntaxChecked": true,
+    "inlineScripts": 3,
+    "cdnRepresentativeChecks": {
+      "count": 3,
+      "status": 200,
+      "allowOrigin": "*"
+    },
+    "nodeGameGatewayUsed": false,
+    "published": false
+  }
+}
