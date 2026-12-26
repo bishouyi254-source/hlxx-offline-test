@@ -1,8 +1,8 @@
 {
   "at": "2026-12-26T04:21:43.560Z",
   "repositoryProposed": "bishouyi254-source/hlxx-offline-test",
-  "pageBytes": 62847014,
-  "catalogEntries": 53367,
+  "pageBytes": 62852428,
+  "catalogEntries": 53372,
   "embeddedEntries": 13516,
   "embeddedRawBytes": 177051091,
   "remoteEntries": 39851,
@@ -20,15 +20,25 @@
     "浏览器与localhost的存档分开"
   ],
   "browserValidation": {
-    "status": "incomplete",
-    "reason": "本轮视觉复测受浏览器连接超时阻塞，未声称所有系统恢复。",
-    "syntaxChecked": true,
-    "imageCategoriesChecked": 12,
-    "atlasCategoriesChecked": 12,
-    "checks": "抽查原图片与plist均返回200、版本校验匹配、plist含frames；头像迁移检查通过。"
+    "status": "passed-for-two-restored-activities",
+    "globalGameValidation": "未声称全系统通过",
+    "unitChecks": 9
   },
-  "release": "animation-avatar-r2",
-  "releaseStatus": "用户已批准更新，部署结果以GitHub Actions为准",
+  "release": "activities-r3",
+  "releaseStatus": "用户已确认发布，部署结果以GitHub Actions为准",
   "addedResourceMappings": 11614,
-  "activities": "活动尚未接通，本次不包含活动修复。"
+  "activities": {
+    "restored": [
+      11011,
+      11012
+    ],
+    "taskTiers": 56,
+    "verified": "原入口、两页签、原奖励到账、防重复领取、保存重载及原横幅",
+    "closed": [
+      11001,
+      11002,
+      "限时、跨服、抽奖、充值"
+    ]
+  },
+  "publicationApproved": true
 }
