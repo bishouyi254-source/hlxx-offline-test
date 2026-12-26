@@ -1,7 +1,7 @@
 {
   "at": "2026-12-26T04:21:43.560Z",
   "repositoryProposed": "bishouyi254-source/hlxx-offline-test",
-  "pageBytes": 62852428,
+  "pageBytes": 62852646,
   "catalogEntries": 53372,
   "embeddedEntries": 13516,
   "embeddedRawBytes": 177051091,
@@ -24,7 +24,7 @@
     "globalGameValidation": "未声称全系统通过",
     "unitChecks": 9
   },
-  "release": "activities-r3",
+  "release": "mobile-texture-r4",
   "releaseStatus": "用户已确认发布，部署结果以GitHub Actions为准",
   "addedResourceMappings": 11614,
   "activities": {
@@ -40,5 +40,25 @@
       "限时、跨服、抽奖、充值"
     ]
   },
-  "publicationApproved": true
+  "publicationApproved": true,
+  "mobileTextureFix": {
+    "cause": "ASTC设备优先选择未提供的压缩纹理",
+    "fix": "加载原引擎后、加载main及boot前优先选择原PNG/JPG，关闭游戏ASTC分支",
+    "actualEngineSelectorChecked": true,
+    "reportedJpegUrlStatus": 200,
+    "physicalPhoneVerified": false,
+    "activitiesPreserved": {
+      "restored": [
+        11011,
+        11012
+      ],
+      "taskTiers": 56,
+      "verified": "原入口、两页签、原奖励到账、防重复领取、保存重载及原横幅",
+      "closed": [
+        11001,
+        11002,
+        "限时、跨服、抽奖、充值"
+      ]
+    }
+  }
 }
