@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-26T04:21:43.560Z",
+  "at": "2026-12-27T01:05:02.7415993Z",
   "repositoryProposed": "bishouyi254-source/hlxx-offline-test",
-  "pageBytes": 62852646,
+  "pageBytes": 64843241,
   "catalogEntries": 53372,
   "embeddedEntries": 13516,
   "embeddedRawBytes": 177051091,
-  "remoteEntries": 39851,
+  "remoteEntries": 39856,
   "remoteListedBytes": 1475828902,
   "remoteHost": "https://client.huanlingxiuxian.com",
   "defaultProfile": "full",
@@ -13,52 +13,46 @@
   "requiresNodeOnHost": false,
   "published": true,
   "knownLimitations": [
-    "尚未实现所有原版系统的离线操作",
-    "满级测试档不代表所有独立系统均已满培养",
-    "原客户端仍报告缺失资源",
-    "联网加载的美术资源依赖原资源站持续可用",
-    "浏览器与localhost的存档分开"
+    "法相/天书/魔器累计接通36条原协议；本轮补洗炼、合成、纹章、普通布阵与器灵装备。重置、重铸、其他培养、豪侠/星图等仍有缺口。",
+    "二轮实际观察到99种未接通请求；其中布阵读取已补接，其余包括业务缺口与离线不提供的联网功能",
+    "幽冥大黑天附加鬼火trump2414.png版本索引无记录，原站未版本化地址HEAD404；主体pet2414资源存在",
+    "45条模型线索的常用展示动作映射未确认，不能全部算作丢失文件",
+    "付费、注册、登录、社交与跨服服务未执行真实操作；被原条件挡住的页签不算通过",
+    "手机尺寸仅浏览器390x844布局模拟；未接入实体手机验收",
+    "尚未逐一执行所有系统培养/装备/任务/领奖动作，完整功能验收不通过"
   ],
-  "browserValidation": {
-    "status": "passed-for-two-restored-activities",
-    "globalGameValidation": "未声称全系统通过",
-    "unitChecks": 9
+  "release": "system-links-r7",
+  "acceptance": "NOT_ACCEPTED_AS_COMPLETE_GAME",
+  "localRegression": {
+    "windows": 36,
+    "tabCases": 145,
+    "petAnimations": 71,
+    "originalAssetUrlsChecked": 3856,
+    "originalAssetUrlsFinalHttpFailures": 0,
+    "finalStartupErrors": 0,
+    "finalPetPageErrors": 0
   },
-  "release": "mobile-texture-r4",
-  "releaseStatus": "用户已确认发布，部署结果以GitHub Actions为准",
-  "addedResourceMappings": 11614,
-  "activities": {
-    "restored": [
-      11011,
-      11012
-    ],
-    "taskTiers": 56,
-    "verified": "原入口、两页签、原奖励到账、防重复领取、保存重载及原横幅",
-    "closed": [
-      11001,
-      11002,
-      "限时、跨服、抽奖、充值"
-    ]
+  "localSystemLinks": {
+    "protocols": 20,
+    "deterministicChecks": 20,
+    "nativeConfigChecks": 9,
+    "faxiangKinds": 16,
+    "tianshuBooks": 12,
+    "tianshuNodes": 1740,
+    "tianshuLinks": 11,
+    "magicArtifacts": 7,
+    "playerSaveTests": "qa-key-only",
+    "finalObservedErrors": 0
   },
-  "publicationApproved": true,
-  "mobileTextureFix": {
-    "cause": "ASTC设备优先选择未提供的压缩纹理",
-    "fix": "加载原引擎后、加载main及boot前优先选择原PNG/JPG，关闭游戏ASTC分支",
-    "actualEngineSelectorChecked": true,
-    "reportedJpegUrlStatus": 200,
-    "physicalPhoneVerified": false,
-    "activitiesPreserved": {
-      "restored": [
-        11011,
-        11012
-      ],
-      "taskTiers": 56,
-      "verified": "原入口、两页签、原奖励到账、防重复领取、保存重载及原横幅",
-      "closed": [
-        11001,
-        11002,
-        "限时、跨服、抽奖、充值"
-      ]
-    }
+  "advancedLocalSystems": {
+    "advancedChecks": 26,
+    "nativeReloadVerified": true,
+    "randomServerParity": "UNVERIFIED",
+    "activityChecks": 9,
+    "newProtocols": 16,
+    "totalProtocols": 36,
+    "qaOnly": true,
+    "completeGame": false,
+    "previousChecks": 20
   }
 }
