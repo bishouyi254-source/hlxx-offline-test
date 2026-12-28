@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-27T01:05:02.7415993Z",
+  "at": "2026-12-28T00:48:52.694Z",
   "repositoryProposed": "bishouyi254-source/hlxx-offline-test",
-  "pageBytes": 64843241,
+  "pageBytes": 66518254,
   "catalogEntries": 53372,
   "embeddedEntries": 13516,
   "embeddedRawBytes": 177051091,
@@ -13,16 +13,13 @@
   "requiresNodeOnHost": false,
   "published": true,
   "knownLimitations": [
-    "法相/天书/魔器累计接通36条原协议；本轮补洗炼、合成、纹章、普通布阵与器灵装备。重置、重铸、其他培养、豪侠/星图等仍有缺口。",
-    "二轮实际观察到99种未接通请求；其中布阵读取已补接，其余包括业务缺口与离线不提供的联网功能",
-    "幽冥大黑天附加鬼火trump2414.png版本索引无记录，原站未版本化地址HEAD404；主体pet2414资源存在",
-    "45条模型线索的常用展示动作映射未确认，不能全部算作丢失文件",
-    "付费、注册、登录、社交与跨服服务未执行真实操作；被原条件挡住的页签不算通过",
-    "手机尺寸仅浏览器390x844布局模拟；未接入实体手机验收",
-    "尚未逐一执行所有系统培养/装备/任务/领奖动作，完整功能验收不通过"
+    "符灵/附魔使用已标注临时本地概率，不声称已找回完整原算法",
+    "原服战斗、跨服、社交、部分独立业务与所有上下文未完整认证",
+    "8条已知原资源地址404，39856项资源仍依赖联网",
+    "测试版不等于全部原版功能恢复，不包含音频"
   ],
-  "release": "system-links-r7",
-  "acceptance": "NOT_ACCEPTED_AS_COMPLETE_GAME",
+  "release": "r14-temporary-local-random",
+  "acceptance": "NOT_READY_AS_COMPLETE_ORIGINAL_GAME",
   "localRegression": {
     "windows": 36,
     "tabCases": 145,
@@ -54,5 +51,95 @@
     "qaOnly": true,
     "completeGame": false,
     "previousChecks": 20
+  },
+  "localCharacterRegression": 29,
+  "r10": {
+    "automaticChecks": 133,
+    "core": 13,
+    "progression": 36,
+    "priorRegression": 84,
+    "native": [
+      "仙童50阶100级模型与属性",
+      "星图节点及底部属性",
+      "法则原RuleN移动卸下及存档",
+      "豪侠六阵营各四个骨骼加载"
+    ],
+    "remaining": "详见本地 repair-r10-audit/本轮修复与未完成项.md；未完成全部上下文及原服规则验收"
+  },
+  "r12": {
+    "addedHandlers": [
+      "C2SSelectStarSkill",
+      "C2SResetStarMap",
+      "C2SWearFuLing",
+      "C2SHaoXiaStarUp",
+      "C2SHaoXiaStarReset",
+      "C2SGetJingMaiInfo",
+      "C2SJingMaiPointGearUp",
+      "C2SJingMaiBreakUp",
+      "C2SUnlockBasicPos",
+      "C2SUnlockFuLingPos",
+      "C2SDecompose"
+    ],
+    "automaticChecks": 152,
+    "core": 14,
+    "progression": 54,
+    "previousSuites": 84,
+    "restrictions": {
+      "C2SWearFuLing": "阻止执行；随机落位及受影响格子规则不足",
+      "C2SRuneMagic": "未接通；概率表不足",
+      "C2SResetStarMap": "仅已确认首次免费重置；后续冷却未认证",
+      "C2SGetPetAMergeFv": "未接通；完整战力汇总缺服务端依据"
+    },
+    "published": false
+  },
+  "r13": {
+    "automaticChecks": 165,
+    "progression": 67,
+    "core": 14,
+    "previousSuites": 84,
+    "confirmedOriginalGuidance": [
+      10501,
+      20350,
+      20825
+    ],
+    "newCapabilities": [
+      "玄女合体阵位/激活/出战/失效/战力",
+      "星图7日周期及递增付费重置",
+      "重置高阶冻结与条件恢复",
+      "满边符印收藏退款、重置与分解保护"
+    ],
+    "remaining": [
+      "符灵随机落位和受影响格子算法",
+      "法则附魔概率与随机边分配",
+      "其他未实现原服/跨服/社交请求",
+      "超新星历史奖励及部分原服战斗尚未完整认证"
+    ],
+    "localAlternativeRulesApproved": false
+  },
+  "r14": {
+    "authorization": "用户明确要求发布至原测试网址，并授权缺少原算法时暂用本地随机替代",
+    "localAlternativeRulesApproved": true,
+    "originalRandomAlgorithmRecovered": false,
+    "automaticChecks": 177,
+    "progressionChecks": 79,
+    "otherChecks": 98,
+    "visibleLabel": "符灵、附魔暂用本地随机规则，非原服概率",
+    "implemented": [
+      "原边界内的六类附魔",
+      "锁边和锁符灵槽保护",
+      "符灵真实Grids与属性/等级效果",
+      "相邻颜色匹配辅助符印链接",
+      "保存失败回退与重进不重抽"
+    ],
+    "nativeValidation": "PASS：原协议附魔、实际扣料、符灵格子和属性、原窗口与保存，见本地native-final.json",
+    "releaseType": "user-authorized-test-update",
+    "knownLimitations": [
+      "原服随机概率尚未恢复，当前为显式临时替代",
+      "部分原服战斗、跨服、社交和独立业务未完成",
+      "8条已知原资源地址404；39856项资源仍需联网",
+      "未认证所有系统、所有业务弹窗和所有移动设备"
+    ],
+    "testReleaseStatus": "READY_FOR_AUTHORIZED_TEST_UPDATE",
+    "publishedBy": "user-authorized git push to existing main"
   }
 }
